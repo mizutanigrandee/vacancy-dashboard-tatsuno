@@ -1,5 +1,4 @@
 {
-  "2026-09-09": [],
   "2026-09-10": [],
   "2026-09-11": [],
   "2026-09-12": [
@@ -1173,19 +1172,7 @@
       "vacancy_ratio": -0.1
     }
   ],
-  "2026-12-03": [
-    {
-      "spike_date": "2026-12-08",
-      "price": 22574.0,
-      "last_price": 21236.0,
-      "price_diff": 1338.0,
-      "price_ratio": 0.063,
-      "vacancy": 16,
-      "last_vac": 19,
-      "vacancy_diff": -3,
-      "vacancy_ratio": -0.1579
-    }
-  ],
+  "2026-12-03": [],
   "2026-12-04": [],
   "2026-12-05": [],
   "2026-12-06": [],
@@ -1224,6 +1211,404 @@
       "last_vac": 22,
       "vacancy_diff": -4,
       "vacancy_ratio": -0.1818
+    }
+  ],
+  "2026-12-09": [
+    {
+      "spike_date": "2026-12-09",
+      "price": 26012.0,
+      "last_price": 24187.0,
+      "price_diff": 1825.0,
+      "price_ratio": 0.0755,
+      "vacancy": 12,
+      "last_vac": 18,
+      "vacancy_diff": -6,
+      "vacancy_ratio": -0.3333
+    },
+    {
+      "spike_date": "2026-12-31",
+      "price": 96696.0,
+      "last_price": 72586.0,
+      "price_diff": 24110.0,
+      "price_ratio": 0.3322,
+      "vacancy": 5,
+      "last_vac": 7,
+      "vacancy_diff": -2,
+      "vacancy_ratio": -0.2857
+    },
+    {
+      "spike_date": "2027-01-01",
+      "price": 61791.0,
+      "last_price": 57189.0,
+      "price_diff": 4602.0,
+      "price_ratio": 0.0805,
+      "vacancy": 8,
+      "last_vac": 9,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1111
+    },
+    {
+      "spike_date": "2027-06-05",
+      "price": 38781.0,
+      "last_price": 36446.0,
+      "price_diff": 2335.0,
+      "price_ratio": 0.0641,
+      "vacancy": 10,
+      "last_vac": 11,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.0909
+    },
+    {
+      "spike_date": "2027-06-12",
+      "price": 38713.0,
+      "last_price": 36544.0,
+      "price_diff": 2169.0,
+      "price_ratio": 0.0594,
+      "vacancy": 10,
+      "last_vac": 11,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.0909
+    },
+    {
+      "spike_date": "2027-06-19",
+      "price": 38585.0,
+      "last_price": 36278.0,
+      "price_diff": 2307.0,
+      "price_ratio": 0.0636,
+      "vacancy": 10,
+      "last_vac": 11,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.0909
+    },
+    {
+      "spike_date": "2027-06-26",
+      "price": 38523.0,
+      "last_price": 36221.0,
+      "price_diff": 2302.0,
+      "price_ratio": 0.0636,
+      "vacancy": 10,
+      "last_vac": 11,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.0909
+    },
+    {
+      "spike_date": "2027-06-27",
+      "price": 26579.0,
+      "last_price": 25248.0,
+      "price_diff": 1331.0,
+      "price_ratio": 0.0527,
+      "vacancy": 11,
+      "last_vac": 12,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.0833
+    },
+    {
+      "spike_date": "2027-07-01",
+      "price": 22910.0,
+      "last_price": 21192.0,
+      "price_diff": 1718.0,
+      "price_ratio": 0.0811,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-02",
+      "price": 25118.0,
+      "last_price": 23032.0,
+      "price_diff": 2086.0,
+      "price_ratio": 0.0906,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-03",
+      "price": 32240.0,
+      "last_price": 29067.0,
+      "price_diff": 3173.0,
+      "price_ratio": 0.1092,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-04",
+      "price": 25118.0,
+      "last_price": 23032.0,
+      "price_diff": 2086.0,
+      "price_ratio": 0.0906,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-08",
+      "price": 22910.0,
+      "last_price": 21192.0,
+      "price_diff": 1718.0,
+      "price_ratio": 0.0811,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-09",
+      "price": 25118.0,
+      "last_price": 23032.0,
+      "price_diff": 2086.0,
+      "price_ratio": 0.0906,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-10",
+      "price": 32240.0,
+      "last_price": 29067.0,
+      "price_diff": 3173.0,
+      "price_ratio": 0.1092,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-11",
+      "price": 25118.0,
+      "last_price": 23032.0,
+      "price_diff": 2086.0,
+      "price_ratio": 0.0906,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-12",
+      "price": 23284.0,
+      "last_price": 21503.0,
+      "price_diff": 1781.0,
+      "price_ratio": 0.0828,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-13",
+      "price": 23284.0,
+      "last_price": 21503.0,
+      "price_diff": 1781.0,
+      "price_ratio": 0.0828,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-14",
+      "price": 23284.0,
+      "last_price": 21503.0,
+      "price_diff": 1781.0,
+      "price_ratio": 0.0828,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-15",
+      "price": 23284.0,
+      "last_price": 21503.0,
+      "price_diff": 1781.0,
+      "price_ratio": 0.0828,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-16",
+      "price": 25118.0,
+      "last_price": 23032.0,
+      "price_diff": 2086.0,
+      "price_ratio": 0.0906,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-17",
+      "price": 34304.0,
+      "last_price": 30787.0,
+      "price_diff": 3517.0,
+      "price_ratio": 0.1142,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-18",
+      "price": 34304.0,
+      "last_price": 30787.0,
+      "price_diff": 3517.0,
+      "price_ratio": 0.1142,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-19",
+      "price": 29766.0,
+      "last_price": 26905.0,
+      "price_diff": 2861.0,
+      "price_ratio": 0.1063,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-20",
+      "price": 24304.0,
+      "last_price": 22353.0,
+      "price_diff": 1951.0,
+      "price_ratio": 0.0873,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-21",
+      "price": 24304.0,
+      "last_price": 22353.0,
+      "price_diff": 1951.0,
+      "price_ratio": 0.0873,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-22",
+      "price": 24304.0,
+      "last_price": 22353.0,
+      "price_diff": 1951.0,
+      "price_ratio": 0.0873,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-23",
+      "price": 25918.0,
+      "last_price": 23698.0,
+      "price_diff": 2220.0,
+      "price_ratio": 0.0937,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-24",
+      "price": 32240.0,
+      "last_price": 29067.0,
+      "price_diff": 3173.0,
+      "price_ratio": 0.1092,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-25",
+      "price": 25918.0,
+      "last_price": 23698.0,
+      "price_diff": 2220.0,
+      "price_ratio": 0.0937,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-26",
+      "price": 24304.0,
+      "last_price": 22353.0,
+      "price_diff": 1951.0,
+      "price_ratio": 0.0873,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-27",
+      "price": 24304.0,
+      "last_price": 22353.0,
+      "price_diff": 1951.0,
+      "price_ratio": 0.0873,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-28",
+      "price": 24304.0,
+      "last_price": 22353.0,
+      "price_diff": 1951.0,
+      "price_ratio": 0.0873,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-29",
+      "price": 24304.0,
+      "last_price": 22353.0,
+      "price_diff": 1951.0,
+      "price_ratio": 0.0873,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-30",
+      "price": 25918.0,
+      "last_price": 23698.0,
+      "price_diff": 2220.0,
+      "price_ratio": 0.0937,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
+    },
+    {
+      "spike_date": "2027-07-31",
+      "price": 32240.0,
+      "last_price": 29067.0,
+      "price_diff": 3173.0,
+      "price_ratio": 0.1092,
+      "vacancy": 5,
+      "last_vac": 6,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.1667
     }
   ]
 }
