@@ -1,12 +1,4 @@
 {
-  "2026-09-13": {
-    "vacancy": 17,
-    "avg_price": 24132.0,
-    "last_vacancy": 22,
-    "last_avg_price": 22224.0,
-    "vacancy_diff": -5,
-    "avg_price_diff": 1908.0
-  },
   "2026-09-14": {
     "vacancy": 15,
     "avg_price": 27455.0,
@@ -744,180 +736,180 @@
     "avg_price_diff": -925.0
   },
   "2026-12-15": {
-    "vacancy": 13,
-    "avg_price": 27683.0,
-    "last_vacancy": 14,
-    "last_avg_price": 24527.0,
-    "vacancy_diff": -1,
-    "avg_price_diff": 3156.0
+    "vacancy": 9,
+    "avg_price": 33064.0,
+    "last_vacancy": 13,
+    "last_avg_price": 27683.0,
+    "vacancy_diff": -4,
+    "avg_price_diff": 5381.0
   },
   "2026-12-16": {
-    "vacancy": 18,
-    "avg_price": 25507.0,
-    "last_vacancy": 19,
-    "last_avg_price": 26212.0,
-    "vacancy_diff": -1,
-    "avg_price_diff": -705.0
+    "vacancy": 15,
+    "avg_price": 28551.0,
+    "last_vacancy": 18,
+    "last_avg_price": 25507.0,
+    "vacancy_diff": -3,
+    "avg_price_diff": 3044.0
   },
   "2026-12-17": {
-    "vacancy": 23,
-    "avg_price": 26893.0,
-    "last_vacancy": 24,
-    "last_avg_price": 26459.0,
-    "vacancy_diff": -1,
-    "avg_price_diff": 434.0
+    "vacancy": 21,
+    "avg_price": 27005.0,
+    "last_vacancy": 23,
+    "last_avg_price": 26893.0,
+    "vacancy_diff": -2,
+    "avg_price_diff": 112.0
   },
   "2026-12-18": {
     "vacancy": 23,
-    "avg_price": 23635.0,
-    "last_vacancy": 24,
-    "last_avg_price": 25312.0,
-    "vacancy_diff": -1,
-    "avg_price_diff": -1677.0
+    "avg_price": 23698.0,
+    "last_vacancy": 23,
+    "last_avg_price": 23635.0,
+    "vacancy_diff": 0,
+    "avg_price_diff": 63.0
   },
   "2026-12-19": {
-    "vacancy": 21,
-    "avg_price": 36332.0,
-    "last_vacancy": 20,
-    "last_avg_price": 36389.0,
-    "vacancy_diff": 1,
-    "avg_price_diff": -57.0
+    "vacancy": 18,
+    "avg_price": 36160.0,
+    "last_vacancy": 21,
+    "last_avg_price": 36332.0,
+    "vacancy_diff": -3,
+    "avg_price_diff": -172.0
   },
   "2026-12-20": {
     "vacancy": 26,
-    "avg_price": 25457.0,
-    "last_vacancy": 27,
-    "last_avg_price": 29914.0,
-    "vacancy_diff": -1,
-    "avg_price_diff": -4457.0
+    "avg_price": 25168.0,
+    "last_vacancy": 26,
+    "last_avg_price": 25457.0,
+    "vacancy_diff": 0,
+    "avg_price_diff": -289.0
   },
   "2026-12-21": {
-    "vacancy": 22,
-    "avg_price": 28911.0,
+    "vacancy": 23,
+    "avg_price": 27893.0,
     "last_vacancy": 22,
-    "last_avg_price": 28885.0,
-    "vacancy_diff": 0,
-    "avg_price_diff": 26.0
+    "last_avg_price": 28911.0,
+    "vacancy_diff": 1,
+    "avg_price_diff": -1018.0
   },
   "2026-12-22": {
-    "vacancy": 18,
-    "avg_price": 27006.0,
+    "vacancy": 17,
+    "avg_price": 27030.0,
     "last_vacancy": 18,
-    "last_avg_price": 25788.0,
-    "vacancy_diff": 0,
-    "avg_price_diff": 1218.0
+    "last_avg_price": 27006.0,
+    "vacancy_diff": -1,
+    "avg_price_diff": 24.0
   },
   "2026-12-23": {
     "vacancy": 20,
-    "avg_price": 26161.0,
+    "avg_price": 26312.0,
     "last_vacancy": 20,
-    "last_avg_price": 26156.0,
+    "last_avg_price": 26161.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 5.0
+    "avg_price_diff": 151.0
   },
   "2026-12-24": {
     "vacancy": 22,
-    "avg_price": 26036.0,
+    "avg_price": 27131.0,
     "last_vacancy": 22,
-    "last_avg_price": 26936.0,
+    "last_avg_price": 26036.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -900.0
+    "avg_price_diff": 1095.0
   },
   "2026-12-25": {
-    "vacancy": 18,
-    "avg_price": 32149.0,
-    "last_vacancy": 19,
-    "last_avg_price": 32409.0,
+    "vacancy": 17,
+    "avg_price": 30110.0,
+    "last_vacancy": 18,
+    "last_avg_price": 32149.0,
     "vacancy_diff": -1,
-    "avg_price_diff": -260.0
+    "avg_price_diff": -2039.0
   },
   "2026-12-26": {
     "vacancy": 14,
-    "avg_price": 41987.0,
+    "avg_price": 41256.0,
     "last_vacancy": 14,
     "last_avg_price": 41987.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -731.0
   },
   "2026-12-27": {
     "vacancy": 16,
-    "avg_price": 39524.0,
-    "last_vacancy": 18,
-    "last_avg_price": 39421.0,
-    "vacancy_diff": -2,
-    "avg_price_diff": 103.0
+    "avg_price": 37387.0,
+    "last_vacancy": 16,
+    "last_avg_price": 39524.0,
+    "vacancy_diff": 0,
+    "avg_price_diff": -2137.0
   },
   "2026-12-28": {
-    "vacancy": 15,
-    "avg_price": 37983.0,
+    "vacancy": 14,
+    "avg_price": 36763.0,
     "last_vacancy": 15,
-    "last_avg_price": 37958.0,
-    "vacancy_diff": 0,
-    "avg_price_diff": 25.0
+    "last_avg_price": 37983.0,
+    "vacancy_diff": -1,
+    "avg_price_diff": -1220.0
   },
   "2026-12-29": {
-    "vacancy": 13,
-    "avg_price": 42513.0,
-    "last_vacancy": 12,
-    "last_avg_price": 39272.0,
-    "vacancy_diff": 1,
-    "avg_price_diff": 3241.0
+    "vacancy": 12,
+    "avg_price": 38922.0,
+    "last_vacancy": 13,
+    "last_avg_price": 42513.0,
+    "vacancy_diff": -1,
+    "avg_price_diff": -3591.0
   },
   "2026-12-30": {
-    "vacancy": 14,
-    "avg_price": 46337.0,
-    "last_vacancy": 13,
-    "last_avg_price": 44824.0,
-    "vacancy_diff": 1,
-    "avg_price_diff": 1513.0
+    "vacancy": 13,
+    "avg_price": 41527.0,
+    "last_vacancy": 14,
+    "last_avg_price": 46337.0,
+    "vacancy_diff": -1,
+    "avg_price_diff": -4810.0
   },
   "2026-12-31": {
     "vacancy": 4,
-    "avg_price": 50230.0,
+    "avg_price": 55976.0,
     "last_vacancy": 4,
     "last_avg_price": 50230.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 5746.0
   },
   "2027-01-01": {
-    "vacancy": 10,
-    "avg_price": 58110.0,
+    "vacancy": 12,
+    "avg_price": 55885.0,
     "last_vacancy": 10,
-    "last_avg_price": 57450.0,
-    "vacancy_diff": 0,
-    "avg_price_diff": 660.0
+    "last_avg_price": 58110.0,
+    "vacancy_diff": 2,
+    "avg_price_diff": -2225.0
   },
   "2027-01-02": {
-    "vacancy": 11,
-    "avg_price": 53322.0,
+    "vacancy": 12,
+    "avg_price": 55532.0,
     "last_vacancy": 11,
     "last_avg_price": 53322.0,
-    "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "vacancy_diff": 1,
+    "avg_price_diff": 2210.0
   },
   "2027-01-03": {
     "vacancy": 22,
-    "avg_price": 43333.0,
+    "avg_price": 44538.0,
     "last_vacancy": 22,
-    "last_avg_price": 44488.0,
+    "last_avg_price": 43333.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -1155.0
+    "avg_price_diff": 1205.0
   },
   "2027-01-04": {
-    "vacancy": 20,
-    "avg_price": 26867.0,
+    "vacancy": 19,
+    "avg_price": 26590.0,
     "last_vacancy": 20,
-    "last_avg_price": 26802.0,
-    "vacancy_diff": 0,
-    "avg_price_diff": 65.0
+    "last_avg_price": 26867.0,
+    "vacancy_diff": -1,
+    "avg_price_diff": -277.0
   },
   "2027-01-05": {
     "vacancy": 18,
-    "avg_price": 21835.0,
+    "avg_price": 21830.0,
     "last_vacancy": 18,
     "last_avg_price": 21835.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -5.0
   },
   "2027-01-06": {
     "vacancy": 22,
@@ -931,97 +923,97 @@
     "vacancy": 26,
     "avg_price": 24076.0,
     "last_vacancy": 26,
-    "last_avg_price": 24080.0,
+    "last_avg_price": 24076.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -4.0
+    "avg_price_diff": 0.0
   },
   "2027-01-08": {
     "vacancy": 27,
-    "avg_price": 25891.0,
+    "avg_price": 25817.0,
     "last_vacancy": 27,
     "last_avg_price": 25891.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -74.0
   },
   "2027-01-09": {
     "vacancy": 25,
-    "avg_price": 37662.0,
+    "avg_price": 37796.0,
     "last_vacancy": 25,
-    "last_avg_price": 37386.0,
+    "last_avg_price": 37662.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 276.0
+    "avg_price_diff": 134.0
   },
   "2027-01-10": {
     "vacancy": 23,
-    "avg_price": 36189.0,
+    "avg_price": 36576.0,
     "last_vacancy": 23,
     "last_avg_price": 36189.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 387.0
   },
   "2027-01-11": {
     "vacancy": 26,
-    "avg_price": 27475.0,
+    "avg_price": 27379.0,
     "last_vacancy": 26,
     "last_avg_price": 27475.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -96.0
   },
   "2027-01-12": {
     "vacancy": 24,
-    "avg_price": 23808.0,
+    "avg_price": 23717.0,
     "last_vacancy": 24,
     "last_avg_price": 23808.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -91.0
   },
   "2027-01-13": {
     "vacancy": 26,
-    "avg_price": 24138.0,
+    "avg_price": 24348.0,
     "last_vacancy": 26,
     "last_avg_price": 24138.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 210.0
   },
   "2027-01-14": {
     "vacancy": 27,
-    "avg_price": 25134.0,
+    "avg_price": 25053.0,
     "last_vacancy": 27,
     "last_avg_price": 25134.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -81.0
   },
   "2027-01-15": {
     "vacancy": 27,
-    "avg_price": 25637.0,
+    "avg_price": 25548.0,
     "last_vacancy": 27,
-    "last_avg_price": 25563.0,
+    "last_avg_price": 25637.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 74.0
+    "avg_price_diff": -89.0
   },
   "2027-01-16": {
     "vacancy": 23,
-    "avg_price": 32126.0,
+    "avg_price": 32118.0,
     "last_vacancy": 23,
     "last_avg_price": 32126.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -8.0
   },
   "2027-01-17": {
     "vacancy": 27,
-    "avg_price": 26547.0,
+    "avg_price": 26615.0,
     "last_vacancy": 27,
     "last_avg_price": 26547.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 68.0
   },
   "2027-01-18": {
     "vacancy": 23,
-    "avg_price": 25766.0,
+    "avg_price": 25762.0,
     "last_vacancy": 23,
-    "last_avg_price": 25758.0,
+    "last_avg_price": 25766.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 8.0
+    "avg_price_diff": -4.0
   },
   "2027-01-19": {
     "vacancy": 22,
@@ -1049,27 +1041,27 @@
   },
   "2027-01-22": {
     "vacancy": 27,
-    "avg_price": 25915.0,
+    "avg_price": 25912.0,
     "last_vacancy": 27,
-    "last_avg_price": 25905.0,
+    "last_avg_price": 25915.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 10.0
+    "avg_price_diff": -3.0
   },
   "2027-01-23": {
     "vacancy": 24,
-    "avg_price": 32517.0,
+    "avg_price": 32451.0,
     "last_vacancy": 24,
     "last_avg_price": 32517.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -66.0
   },
   "2027-01-24": {
     "vacancy": 26,
-    "avg_price": 27037.0,
+    "avg_price": 25825.0,
     "last_vacancy": 26,
-    "last_avg_price": 27040.0,
+    "last_avg_price": 27037.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -3.0
+    "avg_price_diff": -1212.0
   },
   "2027-01-25": {
     "vacancy": 25,
@@ -1099,33 +1091,33 @@
     "vacancy": 27,
     "avg_price": 25264.0,
     "last_vacancy": 27,
-    "last_avg_price": 25267.0,
+    "last_avg_price": 25264.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -3.0
+    "avg_price_diff": 0.0
   },
   "2027-01-29": {
     "vacancy": 27,
-    "avg_price": 26695.0,
+    "avg_price": 26855.0,
     "last_vacancy": 27,
     "last_avg_price": 26695.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 160.0
   },
   "2027-01-30": {
     "vacancy": 26,
-    "avg_price": 34205.0,
+    "avg_price": 34182.0,
     "last_vacancy": 26,
     "last_avg_price": 34205.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -23.0
   },
   "2027-01-31": {
     "vacancy": 27,
-    "avg_price": 28201.0,
+    "avg_price": 28197.0,
     "last_vacancy": 27,
-    "last_avg_price": 26653.0,
+    "last_avg_price": 28201.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 1548.0
+    "avg_price_diff": -4.0
   },
   "2027-02-01": {
     "vacancy": 19,
@@ -1153,11 +1145,11 @@
   },
   "2027-02-04": {
     "vacancy": 25,
-    "avg_price": 25866.0,
+    "avg_price": 25875.0,
     "last_vacancy": 25,
     "last_avg_price": 25866.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 9.0
   },
   "2027-02-05": {
     "vacancy": 24,
@@ -1169,11 +1161,11 @@
   },
   "2027-02-06": {
     "vacancy": 25,
-    "avg_price": 35023.0,
+    "avg_price": 35015.0,
     "last_vacancy": 25,
-    "last_avg_price": 34894.0,
+    "last_avg_price": 35023.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 129.0
+    "avg_price_diff": -8.0
   },
   "2027-02-07": {
     "vacancy": 25,
@@ -1217,19 +1209,19 @@
   },
   "2027-02-12": {
     "vacancy": 26,
-    "avg_price": 26961.0,
+    "avg_price": 26918.0,
     "last_vacancy": 26,
     "last_avg_price": 26961.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -43.0
   },
   "2027-02-13": {
     "vacancy": 25,
-    "avg_price": 35538.0,
+    "avg_price": 35514.0,
     "last_vacancy": 25,
     "last_avg_price": 35538.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -24.0
   },
   "2027-02-14": {
     "vacancy": 26,
@@ -1281,11 +1273,11 @@
   },
   "2027-02-20": {
     "vacancy": 26,
-    "avg_price": 35173.0,
-    "last_vacancy": 25,
-    "last_avg_price": 33831.0,
-    "vacancy_diff": 1,
-    "avg_price_diff": 1342.0
+    "avg_price": 35150.0,
+    "last_vacancy": 26,
+    "last_avg_price": 35173.0,
+    "vacancy_diff": 0,
+    "avg_price_diff": -23.0
   },
   "2027-02-21": {
     "vacancy": 26,
@@ -1321,11 +1313,11 @@
   },
   "2027-02-25": {
     "vacancy": 24,
-    "avg_price": 25696.0,
+    "avg_price": 25747.0,
     "last_vacancy": 24,
     "last_avg_price": 25696.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 51.0
   },
   "2027-02-26": {
     "vacancy": 24,
@@ -1337,11 +1329,11 @@
   },
   "2027-02-27": {
     "vacancy": 25,
-    "avg_price": 34915.0,
+    "avg_price": 34891.0,
     "last_vacancy": 25,
     "last_avg_price": 34915.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -24.0
   },
   "2027-02-28": {
     "vacancy": 26,
@@ -1393,19 +1385,19 @@
   },
   "2027-03-06": {
     "vacancy": 22,
-    "avg_price": 35211.0,
+    "avg_price": 35289.0,
     "last_vacancy": 22,
     "last_avg_price": 35211.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 78.0
   },
   "2027-03-07": {
     "vacancy": 23,
     "avg_price": 29105.0,
     "last_vacancy": 23,
-    "last_avg_price": 29109.0,
+    "last_avg_price": 29105.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -4.0
+    "avg_price_diff": 0.0
   },
   "2027-03-08": {
     "vacancy": 23,
@@ -1417,11 +1409,11 @@
   },
   "2027-03-09": {
     "vacancy": 20,
-    "avg_price": 25074.0,
+    "avg_price": 25069.0,
     "last_vacancy": 20,
     "last_avg_price": 25074.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -5.0
   },
   "2027-03-10": {
     "vacancy": 24,
@@ -1451,9 +1443,9 @@
     "vacancy": 23,
     "avg_price": 37135.0,
     "last_vacancy": 23,
-    "last_avg_price": 38212.0,
+    "last_avg_price": 37135.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -1077.0
+    "avg_price_diff": 0.0
   },
   "2027-03-14": {
     "vacancy": 24,
@@ -1481,19 +1473,19 @@
   },
   "2027-03-17": {
     "vacancy": 23,
-    "avg_price": 24701.0,
+    "avg_price": 24875.0,
     "last_vacancy": 23,
     "last_avg_price": 24701.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 174.0
   },
   "2027-03-18": {
     "vacancy": 24,
-    "avg_price": 26395.0,
+    "avg_price": 26562.0,
     "last_vacancy": 24,
-    "last_avg_price": 26441.0,
+    "last_avg_price": 26395.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -46.0
+    "avg_price_diff": 167.0
   },
   "2027-03-19": {
     "vacancy": 23,
@@ -1507,17 +1499,17 @@
     "vacancy": 21,
     "avg_price": 43611.0,
     "last_vacancy": 21,
-    "last_avg_price": 42055.0,
+    "last_avg_price": 43611.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 1556.0
+    "avg_price_diff": 0.0
   },
   "2027-03-21": {
     "vacancy": 20,
     "avg_price": 42773.0,
     "last_vacancy": 20,
-    "last_avg_price": 42973.0,
+    "last_avg_price": 42773.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -200.0
+    "avg_price_diff": 0.0
   },
   "2027-03-22": {
     "vacancy": 24,
@@ -1529,11 +1521,11 @@
   },
   "2027-03-23": {
     "vacancy": 20,
-    "avg_price": 25796.0,
+    "avg_price": 25792.0,
     "last_vacancy": 20,
-    "last_avg_price": 25792.0,
+    "last_avg_price": 25796.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 4.0
+    "avg_price_diff": -4.0
   },
   "2027-03-24": {
     "vacancy": 23,
@@ -1545,27 +1537,27 @@
   },
   "2027-03-25": {
     "vacancy": 25,
-    "avg_price": 27424.0,
+    "avg_price": 27420.0,
     "last_vacancy": 25,
     "last_avg_price": 27424.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -4.0
   },
   "2027-03-26": {
     "vacancy": 24,
     "avg_price": 29384.0,
-    "last_vacancy": 25,
-    "last_avg_price": 28605.0,
-    "vacancy_diff": -1,
-    "avg_price_diff": 779.0
+    "last_vacancy": 24,
+    "last_avg_price": 29384.0,
+    "vacancy_diff": 0,
+    "avg_price_diff": 0.0
   },
   "2027-03-27": {
     "vacancy": 23,
-    "avg_price": 37910.0,
-    "last_vacancy": 24,
-    "last_avg_price": 36739.0,
-    "vacancy_diff": -1,
-    "avg_price_diff": 1171.0
+    "avg_price": 37906.0,
+    "last_vacancy": 23,
+    "last_avg_price": 37910.0,
+    "vacancy_diff": 0,
+    "avg_price_diff": -4.0
   },
   "2027-03-28": {
     "vacancy": 24,
@@ -1577,27 +1569,27 @@
   },
   "2027-03-29": {
     "vacancy": 21,
-    "avg_price": 27434.0,
+    "avg_price": 27429.0,
     "last_vacancy": 21,
-    "last_avg_price": 27429.0,
+    "last_avg_price": 27434.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 5.0
+    "avg_price_diff": -5.0
   },
   "2027-03-30": {
     "vacancy": 19,
-    "avg_price": 25618.0,
+    "avg_price": 25734.0,
     "last_vacancy": 19,
     "last_avg_price": 25618.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 116.0
   },
   "2027-03-31": {
     "vacancy": 23,
-    "avg_price": 26082.0,
+    "avg_price": 26178.0,
     "last_vacancy": 23,
     "last_avg_price": 26082.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 96.0
   },
   "2027-04-01": {
     "vacancy": 17,
@@ -1609,11 +1601,11 @@
   },
   "2027-04-02": {
     "vacancy": 16,
-    "avg_price": 30425.0,
+    "avg_price": 30431.0,
     "last_vacancy": 16,
     "last_avg_price": 30425.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 6.0
   },
   "2027-04-03": {
     "vacancy": 16,
@@ -1635,9 +1627,9 @@
     "vacancy": 18,
     "avg_price": 27405.0,
     "last_vacancy": 18,
-    "last_avg_price": 27410.0,
+    "last_avg_price": 27405.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -5.0
+    "avg_price_diff": 0.0
   },
   "2027-04-06": {
     "vacancy": 17,
@@ -1657,11 +1649,11 @@
   },
   "2027-04-08": {
     "vacancy": 21,
-    "avg_price": 26086.0,
+    "avg_price": 26081.0,
     "last_vacancy": 21,
     "last_avg_price": 26086.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -5.0
   },
   "2027-04-09": {
     "vacancy": 18,
@@ -1737,11 +1729,11 @@
   },
   "2027-04-18": {
     "vacancy": 21,
-    "avg_price": 27049.0,
+    "avg_price": 27045.0,
     "last_vacancy": 21,
     "last_avg_price": 27049.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -4.0
   },
   "2027-04-19": {
     "vacancy": 17,
@@ -1785,19 +1777,19 @@
   },
   "2027-04-24": {
     "vacancy": 21,
-    "avg_price": 35545.0,
+    "avg_price": 35550.0,
     "last_vacancy": 21,
-    "last_avg_price": 35550.0,
+    "last_avg_price": 35545.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -5.0
+    "avg_price_diff": 5.0
   },
   "2027-04-25": {
     "vacancy": 21,
     "avg_price": 27497.0,
     "last_vacancy": 21,
-    "last_avg_price": 27502.0,
+    "last_avg_price": 27497.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -5.0
+    "avg_price_diff": 0.0
   },
   "2027-04-26": {
     "vacancy": 20,
@@ -1819,9 +1811,9 @@
     "vacancy": 19,
     "avg_price": 30499.0,
     "last_vacancy": 19,
-    "last_avg_price": 30528.0,
+    "last_avg_price": 30499.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -29.0
+    "avg_price_diff": 0.0
   },
   "2027-04-29": {
     "vacancy": 20,
@@ -1850,26 +1842,26 @@
   "2027-05-02": {
     "vacancy": 16,
     "avg_price": 47488.0,
-    "last_vacancy": 17,
-    "last_avg_price": 44107.0,
-    "vacancy_diff": -1,
-    "avg_price_diff": 3381.0
+    "last_vacancy": 16,
+    "last_avg_price": 47488.0,
+    "vacancy_diff": 0,
+    "avg_price_diff": 0.0
   },
   "2027-05-03": {
     "vacancy": 17,
     "avg_price": 46505.0,
-    "last_vacancy": 18,
-    "last_avg_price": 44644.0,
-    "vacancy_diff": -1,
-    "avg_price_diff": 1861.0
+    "last_vacancy": 17,
+    "last_avg_price": 46505.0,
+    "vacancy_diff": 0,
+    "avg_price_diff": 0.0
   },
   "2027-05-04": {
     "vacancy": 17,
     "avg_price": 45719.0,
-    "last_vacancy": 18,
-    "last_avg_price": 43901.0,
-    "vacancy_diff": -1,
-    "avg_price_diff": 1818.0
+    "last_vacancy": 17,
+    "last_avg_price": 45719.0,
+    "vacancy_diff": 0,
+    "avg_price_diff": 0.0
   },
   "2027-05-05": {
     "vacancy": 17,
@@ -1897,11 +1889,11 @@
   },
   "2027-05-08": {
     "vacancy": 19,
-    "avg_price": 33726.0,
+    "avg_price": 33721.0,
     "last_vacancy": 19,
     "last_avg_price": 33726.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": -5.0
   },
   "2027-05-09": {
     "vacancy": 19,
@@ -2073,11 +2065,11 @@
   },
   "2027-05-30": {
     "vacancy": 18,
-    "avg_price": 26390.0,
+    "avg_price": 26385.0,
     "last_vacancy": 18,
-    "last_avg_price": 26385.0,
+    "last_avg_price": 26390.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 5.0
+    "avg_price_diff": -5.0
   },
   "2027-05-31": {
     "vacancy": 17,
@@ -2169,19 +2161,19 @@
   },
   "2027-06-11": {
     "vacancy": 13,
-    "avg_price": 25058.0,
+    "avg_price": 25050.0,
     "last_vacancy": 13,
-    "last_avg_price": 25050.0,
+    "last_avg_price": 25058.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 8.0
+    "avg_price_diff": -8.0
   },
   "2027-06-12": {
     "vacancy": 12,
-    "avg_price": 35215.0,
+    "avg_price": 35207.0,
     "last_vacancy": 12,
-    "last_avg_price": 35290.0,
+    "last_avg_price": 35215.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -75.0
+    "avg_price_diff": -8.0
   },
   "2027-06-13": {
     "vacancy": 13,
@@ -2281,27 +2273,27 @@
   },
   "2027-06-25": {
     "vacancy": 13,
-    "avg_price": 25050.0,
+    "avg_price": 25204.0,
     "last_vacancy": 13,
     "last_avg_price": 25050.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 154.0
   },
   "2027-06-26": {
     "vacancy": 12,
     "avg_price": 35078.0,
     "last_vacancy": 12,
-    "last_avg_price": 35111.0,
+    "last_avg_price": 35078.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -33.0
+    "avg_price_diff": 0.0
   },
   "2027-06-27": {
     "vacancy": 13,
     "avg_price": 24852.0,
     "last_vacancy": 13,
-    "last_avg_price": 24860.0,
+    "last_avg_price": 24852.0,
     "vacancy_diff": 0,
-    "avg_price_diff": -8.0
+    "avg_price_diff": 0.0
   },
   "2027-06-28": {
     "vacancy": 12,
@@ -2417,11 +2409,11 @@
   },
   "2027-07-12": {
     "vacancy": 6,
-    "avg_price": 21503.0,
+    "avg_price": 21837.0,
     "last_vacancy": 6,
     "last_avg_price": 21503.0,
     "vacancy_diff": 0,
-    "avg_price_diff": 0.0
+    "avg_price_diff": 334.0
   },
   "2027-07-13": {
     "vacancy": 6,
