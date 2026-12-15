@@ -1,5 +1,4 @@
 {
-  "2026-09-15": [],
   "2026-09-16": [],
   "2026-09-17": [],
   "2026-09-18": [],
@@ -1067,17 +1066,6 @@
   "2026-12-01": [],
   "2026-12-02": [
     {
-      "spike_date": "2026-12-14",
-      "price": 28493.0,
-      "last_price": 26774.0,
-      "price_diff": 1719.0,
-      "price_ratio": 0.0642,
-      "vacancy": 18,
-      "last_vac": 20,
-      "vacancy_diff": -2,
-      "vacancy_ratio": -0.1
-    },
-    {
       "spike_date": "2027-06-03",
       "price": 28560.0,
       "last_price": 26740.0,
@@ -1552,17 +1540,6 @@
   "2026-12-11": [],
   "2026-12-12": [
     {
-      "spike_date": "2026-12-14",
-      "price": 26442.0,
-      "last_price": 25108.0,
-      "price_diff": 1334.0,
-      "price_ratio": 0.0531,
-      "vacancy": 14,
-      "last_vac": 16,
-      "vacancy_diff": -2,
-      "vacancy_ratio": -0.125
-    },
-    {
       "spike_date": "2026-12-16",
       "price": 26212.0,
       "last_price": 24787.0,
@@ -1631,6 +1608,52 @@
       "last_vac": 18,
       "vacancy_diff": -3,
       "vacancy_ratio": -0.1667
+    }
+  ],
+  "2026-12-15": [
+    {
+      "spike_date": "2026-12-15",
+      "price": 33064.0,
+      "last_price": 27683.0,
+      "price_diff": 5381.0,
+      "price_ratio": 0.1944,
+      "vacancy": 9,
+      "last_vac": 13,
+      "vacancy_diff": -4,
+      "vacancy_ratio": -0.3077
+    },
+    {
+      "spike_date": "2026-12-17",
+      "price": 30461.0,
+      "last_price": 27005.0,
+      "price_diff": 3456.0,
+      "price_ratio": 0.128,
+      "vacancy": 18,
+      "last_vac": 21,
+      "vacancy_diff": -3,
+      "vacancy_ratio": -0.1429
+    },
+    {
+      "spike_date": "2026-12-19",
+      "price": 38140.0,
+      "last_price": 36160.0,
+      "price_diff": 1980.0,
+      "price_ratio": 0.0548,
+      "vacancy": 17,
+      "last_vac": 18,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.0556
+    },
+    {
+      "spike_date": "2027-01-02",
+      "price": 59417.0,
+      "last_price": 55532.0,
+      "price_diff": 3885.0,
+      "price_ratio": 0.07,
+      "vacancy": 11,
+      "last_vac": 12,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.0833
     }
   ]
 }
