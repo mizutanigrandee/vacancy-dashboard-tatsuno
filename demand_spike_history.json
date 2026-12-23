@@ -1,5 +1,4 @@
 {
-  "2026-09-23": [],
   "2026-09-24": [],
   "2026-09-25": [],
   "2026-09-26": [],
@@ -1588,6 +1587,41 @@
       "last_vac": 18,
       "vacancy_diff": -4,
       "vacancy_ratio": -0.2222
+    }
+  ],
+  "2026-12-23": [
+    {
+      "spike_date": "2026-12-23",
+      "price": 28848.0,
+      "last_price": 25223.0,
+      "price_diff": 3625.0,
+      "price_ratio": 0.1437,
+      "vacancy": 14,
+      "last_vac": 18,
+      "vacancy_diff": -4,
+      "vacancy_ratio": -0.2222
+    },
+    {
+      "spike_date": "2026-12-29",
+      "price": 47774.0,
+      "last_price": 44095.0,
+      "price_diff": 3679.0,
+      "price_ratio": 0.0834,
+      "vacancy": 10,
+      "last_vac": 11,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.0909
+    },
+    {
+      "spike_date": "2027-06-02",
+      "price": 24905.0,
+      "last_price": 23632.0,
+      "price_diff": 1273.0,
+      "price_ratio": 0.0539,
+      "vacancy": 12,
+      "last_vac": 13,
+      "vacancy_diff": -1,
+      "vacancy_ratio": -0.0769
     }
   ]
 }
