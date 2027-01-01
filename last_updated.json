@@ -1,8 +1,8 @@
 {
-  "last_updated_iso": "2026-12-31T13:16:34+09:00",
-  "last_updated_jst": "2026-12-31 13:16:34 JST",
+  "last_updated_iso": "2027-01-01T13:36:26+09:00",
+  "last_updated_jst": "2027-01-01 13:36:26 JST",
   "source": "github-actions",
-  "git_sha": "3b850f9",
+  "git_sha": "fc288f3",
   "market": "西播磨・瀬戸内沿岸（たつの中心）",
   "market_version": 3,
   "market_hotel_count": 42,
